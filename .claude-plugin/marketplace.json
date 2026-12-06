@@ -1,0 +1,5 @@
+{
+  "name": "claude-conso-bar",
+  "owner": { "name": "NpuiGit" },
+  "plugins": [{ "name": "conso-bar", "source": "./" }]
+}
