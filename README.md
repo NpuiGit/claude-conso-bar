@@ -34,3 +34,7 @@ claude plugin install conso-bar --marketplace NpuiGit/claude-conso-bar
 ```
 
 Dans l'application desktop, où `/plugin` ne fonctionne pas : clique sur **+** à côté du champ de saisie, puis **Plugins**, **Add marketplace** avec `NpuiGit/claude-conso-bar`, puis **Add plugin**.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).

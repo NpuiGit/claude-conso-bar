@@ -2,5 +2,6 @@
   "name": "conso-bar",
   "version": "0.4.3",
   "description": "Conso Bar : 5 heures, Hebdo et Contexte en barres au-dessus du prompt, aux couleurs de l'écran d'utilisation, en plusieurs langues",
-  "types": "./types/index.d.ts"
+  "types": "./types/index.d.ts",
+  "license": "MIT"
 }
